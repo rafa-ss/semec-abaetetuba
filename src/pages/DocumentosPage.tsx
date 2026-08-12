@@ -20,10 +20,17 @@ export function DocumentosPage() {
   const [category, setCategory] = useState<DocumentCategory | 'Todas'>('Todas')
   const [page, setPage] = useState(1)
   const [toast, setToast] = useState<string | null>(null)
+  const [loading, setLoading] = useState(true)
 
   const results = useMemo(() => filterDocuments({ query, category }), [query, category])
   const totalPages = Math.max(1, Math.ceil(results.length / PAGE_SIZE))
   const current = results.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)
+
+  useEffect(() => {
+    setLoading(true)
+    const timer = window.setTimeout(() => setLoading(false), 260)
+    return () => window.clearTimeout(timer)
+  }, [query, category])
 
   function handleFilter(next: DocumentCategory | 'Todas') {
     setCategory(next)
