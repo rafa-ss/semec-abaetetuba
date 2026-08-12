@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="SEMEC Abaetetuba">
+  <rect width="64" height="64" rx="12" fill="#0B2E44"/>
+  <path d="M8 46c6-6 12-4 16 0s10 6 16 0 10-6 16 0" fill="none" stroke="#C4A15A" stroke-width="2.2"/>
+  <path d="M8 52c6-6 12-4 16 0s10 6 16 0 10-6 16 0" fill="none" stroke="#1A7A6D" stroke-width="2"/>
+  <path d="M18 38V22l14-8 14 8v16" fill="none" stroke="#F7F4EC" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M32 16v24" stroke="#C4A15A" stroke-width="1.6"/>
+</svg>

@@ -1,0 +1,107 @@
+/**
+ * MOCK — Documentos demonstrativos.
+ * Nenhum arquivo abaixo é um ato oficial. Substituir por API (GET /documentos).
+ */
+import type { DocumentItem } from '@/types'
+
+export const documents: DocumentItem[] = [
+  {
+    id: 'd-01',
+    slug: 'calendario-escolar-2026',
+    title: 'Calendário Escolar da Rede Municipal — 2026 (minuta demonstrativa)',
+    category: 'Calendários',
+    publishedAt: '2025-12-10',
+    summary:
+      'Minuta fictícia com datas de início e término do ano letivo, recessos e formação. Sem validade oficial.',
+    fileName: 'calendario-escolar-2026-demonstrativo.pdf',
+    fileSize: '420 KB',
+    pages: 6,
+  },
+  {
+    id: 'd-02',
+    slug: 'portaria-organizacao-ano-letivo',
+    title: 'Portaria nº [nº a inserir]/2026 — Organização do ano letivo',
+    category: 'Portarias',
+    publishedAt: '2026-01-15',
+    summary: 'Modelo de portaria para organização do calendário e da jornada. Documento demonstrativo.',
+    fileName: 'portaria-organizacao-ano-letivo-demo.pdf',
+    fileSize: '188 KB',
+    pages: 4,
+  },
+  {
+    id: 'd-03',
+    slug: 'resolucao-conselho-alimentacao',
+    title: 'Resolução do Conselho de Alimentação Escolar — modelo',
+    category: 'Resoluções',
+    publishedAt: '2026-03-04',
+    summary: 'Texto-modelo sobre atribuições do CAE. Não corresponde a uma resolução publicada.',
+    fileName: 'resolucao-cae-modelo.pdf',
+    fileSize: '256 KB',
+    pages: 8,
+  },
+  {
+    id: 'd-04',
+    slug: 'edital-processo-seletivo-demonstrativo',
+    title: 'Edital de processo seletivo simplificado — [nº a inserir]/2026',
+    category: 'Editais',
+    publishedAt: '2026-05-20',
+    summary: 'Peça fictícia para demonstrar listagem de editais. Sem inscrições reais.',
+    fileName: 'edital-pss-2026-demo.pdf',
+    fileSize: '1,1 MB',
+    pages: 18,
+  },
+  {
+    id: 'd-05',
+    slug: 'comunicado-transporte-fluvial',
+    title: 'Comunicado — reorganização de rotas do transporte fluvial',
+    category: 'Comunicados',
+    publishedAt: '2026-06-16',
+    summary: 'Aviso demonstrativo às famílias sobre horários de embarque nas comunidades.',
+    fileName: 'comunicado-transporte-fluvial.pdf',
+    fileSize: '96 KB',
+    pages: 2,
+  },
+  {
+    id: 'd-06',
+    slug: 'normativa-matricula',
+    title: 'Instrução normativa de matrícula e rematrícula — modelo',
+    category: 'Normativas',
+    publishedAt: '2025-11-22',
+    summary: 'Orienta o fluxo futuro de matrícula on-line e presencial. Sem efeito normativo neste protótipo.',
+    fileName: 'instrucao-normativa-matricula.pdf',
+    fileSize: '340 KB',
+    pages: 11,
+  },
+  {
+    id: 'd-07',
+    slug: 'regimento-escolar-padrao',
+    title: 'Regimento Escolar Padrão da Rede — versão de estudo',
+    category: 'Outros',
+    publishedAt: '2025-09-08',
+    summary: 'Documento de estudo para padronização de regimentos. Dado demonstrativo.',
+    fileName: 'regimento-escolar-padrao-estudo.pdf',
+    fileSize: '2,4 MB',
+    pages: 42,
+  },
+  {
+    id: 'd-08',
+    slug: 'portaria-designacao-comissao',
+    title: 'Portaria de designação de comissão de avaliação institucional',
+    category: 'Portarias',
+    publishedAt: '2026-04-11',
+    summary: 'Modelo de portaria de designação. Nomes de servidores não são reais.',
+    fileName: 'portaria-comissao-avaliacao.pdf',
+    fileSize: '140 KB',
+    pages: 3,
+  },
+]
+
+export const documentCategories = [
+  'Portarias',
+  'Resoluções',
+  'Editais',
+  'Calendários',
+  'Comunicados',
+  'Normativas',
+  'Outros',
+] as const
